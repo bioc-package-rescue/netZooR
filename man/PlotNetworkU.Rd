@@ -43,7 +43,6 @@ and additional genes.
 }
 
 \examples{
-\donttest{
 # PlotNetworkU example
-}
+1 + 1
 }

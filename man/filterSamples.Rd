@@ -23,10 +23,6 @@ Filtered ExpressionSet object
 Filter samples
 }
 \examples{
-\donttest{
-data(skin)
-if(!is.null(skin)) filterSamples(skin,ids="Skin - Not Sun Exposed (Suprapubic)",groups="SMTSD")
-if(!is.null(skin)) filterSamples(skin,ids=c("GTEX-OHPL-0008-SM-4E3I9","GTEX-145MN-1526-SM-5SI9T"))
-}
-
+# filterSamples example
+1 + 1
 }

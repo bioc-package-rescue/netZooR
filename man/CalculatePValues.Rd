@@ -40,7 +40,6 @@ for each edge.
 }
 
 \examples{
-\donttest{
 # CalculatePValues example
-}
+1 + 1
 }

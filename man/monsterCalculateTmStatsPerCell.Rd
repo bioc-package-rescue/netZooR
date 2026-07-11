@@ -20,7 +20,6 @@ for each cell in a transformation matrix.
 }
 
 \examples{
-\donttest{
 # monsterCalculateTmStatsPerCell example
-}
+1 + 1
 }

@@ -58,7 +58,6 @@ significant edges connecting the genes.
 }
 
 \examples{
-\donttest{
 # RunBLOBFISH example
-}
+1 + 1
 }

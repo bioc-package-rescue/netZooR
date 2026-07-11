@@ -37,7 +37,6 @@ Description: Estimates a multi-omic Gaussian graphical model for two input layer
 }
 
 \examples{
-\donttest{
 # dragon example
-}
+1 + 1
 }

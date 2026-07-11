@@ -26,7 +26,6 @@ Function to run GSEA for a numeric phenotype
 }
 
 \examples{
-\donttest{
 # gsea_numeric example
-}
+1 + 1
 }

@@ -21,7 +21,6 @@ Normalize gene mutation scores by gene length.
 }
 
 \examples{
-\donttest{
 # sambarCorgenelength example
-}
+1 + 1
 }

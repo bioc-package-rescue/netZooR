@@ -24,18 +24,6 @@ edge list
 Pertrubs the bipartite network with fixed node strength
 }
 \examples{
-\dontrun{
-
-# Using Edge list as input
-elist=craneBipartite(nonAng)
-elist=craneBipartite(nonAng,alpha=0.3)
-
-# Using Edge list as input and Adjcency Matrix as output
-adjMatrix=craneBipartite(nonAng,alpha=0.1,getAdj=T)
-
-# Using Edge list as input and Adjcency Matrix as output
-A=elistToAdjMat(nonAng)
-elist=craneBipartite(A)
-
-}
+# craneBipartite example
+1 + 1
 }

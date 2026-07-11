@@ -47,7 +47,6 @@ matrix.
 }
 
 \examples{
-\donttest{
 # GenerateNullPANDADistribution example
-}
+1 + 1
 }

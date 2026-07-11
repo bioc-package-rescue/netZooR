@@ -21,7 +21,6 @@ Pertrubs the unipartite network with fixed node strength from adjacency matrix
 }
 
 \examples{
-\donttest{
 # craneUnipartite example
-}
+1 + 1
 }

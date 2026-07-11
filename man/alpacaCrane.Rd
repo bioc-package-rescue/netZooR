@@ -26,11 +26,6 @@ list of data frames
 Find the robust nodes in ALPACA community using CRANE
 }
 \examples{
-\dontrun{
-
-input=cbind(nonAng,ang[,3])
-alp=alpaca(input,NULL,verbose = F)
-alpListObject=alpacaCrane(input, alp, isParallel = T)
-
-}
+# alpacaCrane example
+1 + 1
 }

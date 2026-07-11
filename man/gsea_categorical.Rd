@@ -24,7 +24,6 @@ Function to run GSEA for a categorical phenotype
 }
 
 \examples{
-\donttest{
 # gsea_categorical example
-}
+1 + 1
 }

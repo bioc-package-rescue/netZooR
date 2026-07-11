@@ -19,7 +19,6 @@ Convert .gmt files into a binary matrix.
 }
 
 \examples{
-\donttest{
 # sambarConvertgmt example
-}
+1 + 1
 }

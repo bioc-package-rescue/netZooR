@@ -31,7 +31,6 @@ significant edges connecting the genes.
 }
 
 \examples{
-\donttest{
 # RunUNAGI example
-}
+1 + 1
 }

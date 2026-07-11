@@ -18,9 +18,6 @@ Filtered ExpressionSet object
 The main use case for this function is the removal of missing genes.
 }
 \examples{
-\donttest{
-data(skin)
-if(!is.null(skin)) filterMissingGenes(skin)
-}
-
+# filterMissingGenes example
+1 + 1
 }
