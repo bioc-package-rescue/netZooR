@@ -22,3 +22,9 @@ downloaded from http://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp)}
 \description{
 Function to run GSEA for a categorical phenotype
 }
+
+\examples{
+\donttest{
+# gsea_categorical example
+}
+}

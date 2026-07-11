@@ -19,7 +19,7 @@ COmplex Network Description Of Regulators (CONDOR) implements methods for cluste
 ## Installation
 CONDOR can be installed through netZooR as follows:
 
-```{r,eval=FALSE}
+```r
 if(!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 BiocManager::install("netZooR")

@@ -10,7 +10,7 @@ vignette: >
 ---
 
 Install and load netZooR package
-```{r,eval = FALSE}
+```r
 # install.packages("devtools") 
 library(devtools)
 # install netZooR pkg with vignettes, otherwise remove the "build_vignettes = TRUE" argument.

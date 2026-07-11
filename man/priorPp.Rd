@@ -17,3 +17,9 @@ A filtered prior network (adjacency matrix).
 \description{
 Filter low confident edge signs in the prior network using GeneNet
 }
+
+\examples{
+\donttest{
+# priorPp example
+}
+}

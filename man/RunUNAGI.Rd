@@ -29,3 +29,9 @@ Given a set of genes of interest, full unipartite networks with scores (one netw
 cutoff for statistical testing, and a hop constraint, UNAGI finds a subnetwork of
 significant edges connecting the genes.
 }
+
+\examples{
+\donttest{
+# RunUNAGI example
+}
+}

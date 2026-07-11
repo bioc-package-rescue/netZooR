@@ -56,3 +56,9 @@ Given a set of genes of interest, full bipartite networks with scores (one netwo
 cutoff for statistical testing, and a hop constraint, BLOBFISH finds a subnetwork of
 significant edges connecting the genes.
 }
+
+\examples{
+\donttest{
+# RunBLOBFISH example
+}
+}

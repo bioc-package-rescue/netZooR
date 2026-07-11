@@ -35,3 +35,9 @@ A list of model results. cov : the shrunken covariance matrix
 \description{
 Description: Estimates a multi-omic Gaussian graphical model for two input layers of paired omic data.
 }
+
+\examples{
+\donttest{
+# dragon example
+}
+}

@@ -51,3 +51,9 @@ A bipartite plot of the network
 Plot the networks, using different colors for transcription factors, genes of interest,
 and additional genes.
 }
+
+\examples{
+\donttest{
+# PlotNetwork example
+}
+}

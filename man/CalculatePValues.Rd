@@ -38,3 +38,9 @@ A vector of p-values, one for each edge.
 Calculate p-values for all edges in the network using a Wilcoxon two-sample test
 for each edge.
 }
+
+\examples{
+\donttest{
+# CalculatePValues example
+}
+}
