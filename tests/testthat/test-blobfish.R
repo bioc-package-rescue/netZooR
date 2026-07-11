@@ -449,6 +449,9 @@ test_that("[BLOBFISH] CalculatePValues() with verbose=FALSE works", {
   expect_equal(length(pvalues), nrow(startingNetwork))
 })
 test_that("[BLOBFISH] GenerateNullPANDADistribution() function yields expected results",{
+  # Skip if Python or required modules are not available
+  skip_if_not(reticulate::py_module_available("pandas"), "Python pandas module not available")
+  skip_if_not(reticulate::py_module_available("numpy"), "Python numpy module not available")
   
   # Set toy PPI and prior data.
   toyPPIpath <- system.file("extdata", "toy_ppi_prior.txt", package = "netZooR", mustWork = TRUE)
