@@ -16,3 +16,11 @@ second column is gene name, and third column is edge weight.
 \description{
 Convert a bipartite adjacency matrix to an edgelist
 }
+
+\examples{
+# Convert adjacency matrix to edgelist
+adj <- matrix(c(1, 2, 3, 4), nrow = 2)
+rownames(adj) <- c("TF1", "TF2")
+colnames(adj) <- c("G1", "G2")
+adj2el(adj)
+}

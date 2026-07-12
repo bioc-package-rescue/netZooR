@@ -19,3 +19,9 @@ Mutation rate-adjusted gene mutation scores.
 \description{
 Normalize gene mutation scores by gene length.
 }
+
+\examples{
+\donttest{
+# sambarCorgenelength example
+}
+}

@@ -17,3 +17,9 @@ A matrix containing gene set mutation scores.
 \description{
 Convert .gmt files into a binary matrix.
 }
+
+\examples{
+\donttest{
+# sambarConvertgmt example
+}
+}

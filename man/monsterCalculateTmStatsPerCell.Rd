@@ -18,3 +18,9 @@ p-values, adjusted p-values, z-scores (if applicable)
 This function powers both the p-value and t-value (or z-score) calculations
 for each cell in a transformation matrix.
 }
+
+\examples{
+\donttest{
+# monsterCalculateTmStatsPerCell example
+}
+}

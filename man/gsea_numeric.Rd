@@ -24,3 +24,9 @@ downloaded from http://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp)}
 \description{
 Function to run GSEA for a numeric phenotype
 }
+
+\examples{
+\donttest{
+# gsea_numeric example
+}
+}

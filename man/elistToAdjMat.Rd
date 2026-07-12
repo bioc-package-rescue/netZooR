@@ -17,3 +17,9 @@ Adjcency Matrix
 \description{
 Converts edge list to adjacency matrix
 }
+
+\examples{
+# Convert edgelist to adjacency matrix
+elist <- data.frame(tf=c("TF1", "TF2"), gene=c("G1", "G2"), weight=c(1.5, 2.5))
+elistToAdjMat(elist)
+}

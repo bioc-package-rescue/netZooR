@@ -41,3 +41,9 @@ be included in the color mapping.}
 Plot the networks, using different colors for transcription factors, genes of interest,
 and additional genes.
 }
+
+\examples{
+\donttest{
+# PlotNetworkU example
+}
+}

@@ -16,3 +16,9 @@ An adjacency matrix with rows as TFs and columns as genes.
 \description{
 Convert bipartite edge list to adjacency mat
 }
+
+\examples{
+# Convert edgelist to adjacency matrix
+elist <- data.frame(tf=c("TF1", "TF2"), gene=c("G1", "G2"), weight=c(1.5, 2.5))
+el2adj(elist)
+}

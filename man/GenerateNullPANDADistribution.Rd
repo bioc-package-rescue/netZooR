@@ -45,3 +45,9 @@ the gene region, and (3) the genes regulated by the TF are not coexpressed with 
 gene in question. We obtain this by inputting an empty prior and an identity coexpression
 matrix.
 }
+
+\examples{
+\donttest{
+# GenerateNullPANDADistribution example
+}
+}

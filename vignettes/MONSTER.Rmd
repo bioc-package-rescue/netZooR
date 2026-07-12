@@ -28,7 +28,7 @@ MONSTER takes in sequence motif data linking transcription factors (TFs) to gene
 ## Installing netZooR
 
 Install and load netZooR package
-```{r,eval = FALSE}
+```r
 # install.packages("devtools")
 library(devtools)
 # install netZooR pkg with vignettes, otherwise remove the "build_vignettes = TRUE" argument.
